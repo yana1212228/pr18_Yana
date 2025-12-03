@@ -1,1 +1,1 @@
-# pr18_Yana
+print("Hi!")
